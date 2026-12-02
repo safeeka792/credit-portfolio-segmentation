@@ -284,7 +284,7 @@ How to Run the Project
 
 1. Clone the repository
 
-git clone https://github.com/nasreenbanu-stack/Credit-Portfolio-Segmentation.git
+git clone 
 cd Credit-Portfolio-Segmentation
 
 2. Create a virtual environment
