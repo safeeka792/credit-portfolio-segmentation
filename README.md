@@ -284,7 +284,7 @@ How to Run the Project
 
 1. Clone the repository
 
-git clone 
+git clone https://github.com/safeeka792/credit-portfolio-segmentation.git
 cd Credit-Portfolio-Segmentation
 
 2. Create a virtual environment
